@@ -4239,6 +4239,114 @@
         "search": "India music intitle:2004 filetype:bitmap"
       },
       "source": "commons"
+    },
+    "bfb0ad2f41f14438d1e78b137d7ebe8025ea6a5c4ac23891553d2719720a8d02": {
+      "cursor": 50,
+      "done": false,
+      "query": {
+        "year": 1907,
+        "search": "Egypt music intitle:1907 filetype:bitmap"
+      },
+      "source": "commons"
+    },
+    "c7bac3476f917d37af99efc7f6d1c3deca455ebe3ea14f7123564c079dfd5cca": {
+      "cursor": 50,
+      "done": false,
+      "query": {
+        "year": 1928,
+        "search": "Brazil city intitle:1928 filetype:bitmap"
+      },
+      "source": "commons"
+    },
+    "15011ba0e30483afc1d38db22464fa1817551d585cfd68baded56adc5de101c3": {
+      "cursor": 50,
+      "done": false,
+      "query": {
+        "year": 1946,
+        "search": "London street intitle:1946 filetype:bitmap"
+      },
+      "source": "commons"
+    },
+    "4025218135351d9a9cec803498822392942c5e34effe508253c6856536676b9b": {
+      "cursor": 0,
+      "done": true,
+      "query": {
+        "year": 1919,
+        "search": "Mexico train intitle:1919 filetype:bitmap"
+      },
+      "source": "commons"
+    },
+    "bffaabf40777017717234b15aa38de205042855323e01284efb45ac0ad9b6201": {
+      "cursor": 50,
+      "done": false,
+      "query": {
+        "year": 1963,
+        "search": "Australia family intitle:1963 filetype:bitmap"
+      },
+      "source": "commons"
+    },
+    "c4a809ec21cbbe73832208926cd55f57eef8da927f5ca302b4f40280f82c4eff": {
+      "cursor": 0,
+      "done": true,
+      "query": {
+        "year": 1927,
+        "search": "China market intitle:1927 filetype:bitmap"
+      },
+      "source": "commons"
+    },
+    "181c855c076d53590e043e14a3478bbbb30c0eba08ddb0b0f1eeefc8f519b7bb": {
+      "cursor": 0,
+      "done": true,
+      "query": {
+        "year": 1938,
+        "search": "Kenya cars intitle:1938 filetype:bitmap"
+      },
+      "source": "commons"
+    },
+    "ef02b04f2d2ea505809f6a1d4e152662b0f2db9df6d8fe2df0e3cc0d76974045": {
+      "cursor": 0,
+      "done": true,
+      "query": {
+        "year": 1936,
+        "search": "New York school intitle:1936 filetype:bitmap"
+      },
+      "source": "commons"
+    },
+    "ee2438fe2aad1af1c90d68a526c84a517428ce1399a38b861ea24701365c69ef": {
+      "cursor": 0,
+      "done": true,
+      "query": {
+        "year": 1914,
+        "search": "Singapore fashion intitle:1914 filetype:bitmap"
+      },
+      "source": "commons"
+    },
+    "5a32532d44dd2e17a854f106d7429ca253f6a111952dc89ca32f3ba849241946": {
+      "cursor": 50,
+      "done": false,
+      "query": {
+        "year": 1941,
+        "search": "France factory intitle:1941 filetype:bitmap"
+      },
+      "source": "commons"
+    },
+    "eddb23801618e028415cc33c6e872ad2c32a7931759874f649c58ced7a3b2083": {
+      "cursor": 0,
+      "done": true,
+      "query": {
+        "year": 1976,
+        "search": "India music intitle:1976 filetype:bitmap"
+      },
+      "source": "commons"
+    },
+    "b75ebbea8644767e84d36119faeec7760371156789f51ab8ced1241dfb99d2b4": {
+      "cursor": 0,
+      "done": true,
+      "query": {
+        "year": 1964,
+        "search": "Japan city intitle:1964 filetype:bitmap"
+      },
+      "source": "commons"
     }
   },
   "failures": [
