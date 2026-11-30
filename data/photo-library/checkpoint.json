@@ -2252,7 +2252,7 @@
       "source": "commons"
     },
     "7eeda22fbdfe478f1b343c1c90a50f9b5e7d4c10dfabc7264a8cd2ffdf62c70e": {
-      "cursor": 150,
+      "cursor": 200,
       "done": false,
       "query": {
         "year": 1928,
@@ -4345,6 +4345,87 @@
       "query": {
         "year": 1964,
         "search": "Japan city intitle:1964 filetype:bitmap"
+      },
+      "source": "commons"
+    },
+    "5701f5b8346ea0da574354370dfac0019725b24ef8df0608cea345d409be8aa4": {
+      "cursor": 50,
+      "done": false,
+      "query": {
+        "year": 1907,
+        "search": "street intitle:1907 filetype:bitmap"
+      },
+      "source": "commons"
+    },
+    "0722ae0963f8af1f227ac9159cd1a21db60af196a5bc24c9d52da4acf52eec67": {
+      "cursor": 50,
+      "done": false,
+      "query": {
+        "year": 1912,
+        "search": "train intitle:1912 filetype:bitmap"
+      },
+      "source": "commons"
+    },
+    "22f982fb9d423635104468130fa0233c0933d75402bc4e65a705aad418d26e83": {
+      "cursor": 50,
+      "done": false,
+      "query": {
+        "year": 1994,
+        "search": "family intitle:1994 filetype:bitmap"
+      },
+      "source": "commons"
+    },
+    "de5ce9aa8109a6705d780305da920980eee765bd8a56cef07a5f7890469f53d5": {
+      "cursor": 50,
+      "done": false,
+      "query": {
+        "year": 1924,
+        "search": "market intitle:1924 filetype:bitmap"
+      },
+      "source": "commons"
+    },
+    "2b1fd20f5d09fab368ea9e9ff179fe900e01bae04040b2a2d57048b725ef7d7f": {
+      "cursor": 50,
+      "done": false,
+      "query": {
+        "year": 1966,
+        "search": "cars intitle:1966 filetype:bitmap"
+      },
+      "source": "commons"
+    },
+    "89930e2d029e918d3657ad7a707f52035c4e3200aedb2468519ee6a9a1109aba": {
+      "cursor": 50,
+      "done": false,
+      "query": {
+        "year": 1913,
+        "search": "school intitle:1913 filetype:bitmap"
+      },
+      "source": "commons"
+    },
+    "32d8eefae812d2036ccfcc6607a179f5ab42e1e90d1a8810b1dfe9b32c6235d5": {
+      "cursor": 50,
+      "done": false,
+      "query": {
+        "year": 1944,
+        "search": "fashion intitle:1944 filetype:bitmap"
+      },
+      "source": "commons"
+    },
+    "6f4ba157f03f81f230c873cd314f45f9254d94f36196b595d2d9274a395675f5": {
+      "cursor": 50,
+      "done": false,
+      "query": {
+        "year": 1988,
+        "search": "factory intitle:1988 filetype:bitmap"
+      },
+      "source": "commons"
+    },
+    "708c60c47f0f6d1cf227c9bd99a90ea14bdc2e83161d62e1964e1447be5e0a3f": {
+      "cursor": 0,
+      "done": false,
+      "query": {
+        "year": 1977,
+        "search": "music intitle:1977 filetype:bitmap"
       },
       "source": "commons"
     }
