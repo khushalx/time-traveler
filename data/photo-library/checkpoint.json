@@ -2558,7 +2558,7 @@
       "source": "commons"
     },
     "0cae0e5ae0fcd66205f97c4082e0d98952393aad309f52ca3bdd999473c26cc9": {
-      "cursor": 50,
+      "cursor": 100,
       "done": false,
       "query": {
         "year": 1937,
@@ -3071,7 +3071,7 @@
       "source": "commons"
     },
     "57bf8f08e6a73694181b2672206609acfb944eb2768bcd290d8b7077d6feefb0": {
-      "cursor": 100,
+      "cursor": 150,
       "done": false,
       "query": {
         "year": 1934,
@@ -4633,6 +4633,69 @@
       "query": {
         "year": 1925,
         "search": "Mexico market intitle:1925 filetype:bitmap"
+      },
+      "source": "commons"
+    },
+    "81631715659a39897c8ac0f45a706eee3553c4bb18145478e851cd89404198cf": {
+      "cursor": 50,
+      "done": false,
+      "query": {
+        "year": 1928,
+        "search": "family intitle:1928 filetype:bitmap"
+      },
+      "source": "commons"
+    },
+    "1b5a83da0be0ecf7a5c7bb2af76a73903a126e1f9df08c4c2a42aac951b269aa": {
+      "cursor": 50,
+      "done": false,
+      "query": {
+        "year": 1943,
+        "search": "market intitle:1943 filetype:bitmap"
+      },
+      "source": "commons"
+    },
+    "1deafd84bb35e447ad176ee046b169d76c55f5daaa9ba259769fae8dbcc846cd": {
+      "cursor": 50,
+      "done": false,
+      "query": {
+        "year": 1936,
+        "search": "fashion intitle:1936 filetype:bitmap"
+      },
+      "source": "commons"
+    },
+    "802038f374831f156e74294da0bb539e442b6a2107fbc3d87d9e0e6aab29c355": {
+      "cursor": 50,
+      "done": false,
+      "query": {
+        "year": 1998,
+        "search": "factory intitle:1998 filetype:bitmap"
+      },
+      "source": "commons"
+    },
+    "c759790b557ccde0445eefaf34bce8815fc16af195717e24331b8d3d908046ac": {
+      "cursor": 50,
+      "done": false,
+      "query": {
+        "year": 1908,
+        "search": "music intitle:1908 filetype:bitmap"
+      },
+      "source": "commons"
+    },
+    "86349a4f53c5ed2881134580140014166e2ebe556855f61a251396cb6a31db8d": {
+      "cursor": 50,
+      "done": false,
+      "query": {
+        "year": 1941,
+        "search": "city intitle:1941 filetype:bitmap"
+      },
+      "source": "commons"
+    },
+    "f2c30363563ea5b995425540755140e047a14b0a4d9475988726a4ab36291d0e": {
+      "cursor": 0,
+      "done": false,
+      "query": {
+        "year": 1919,
+        "search": "street intitle:1919 filetype:bitmap"
       },
       "source": "commons"
     }
