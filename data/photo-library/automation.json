@@ -1,18 +1,18 @@
 {
-  "sequence": 45,
+  "sequence": 46,
   "policy": "commons-auto-v1",
-  "startedAt": "2026-12-06T13:27:10.456Z",
-  "completedAt": "2026-12-06T13:31:16.140Z",
-  "added": 2,
-  "total": 316,
-  "tag": "photo-live-d3d2c985ec22b382",
-  "version": "bf0d093f4984b6e1",
-  "checked": 3,
+  "startedAt": "2026-12-07T15:15:08.379Z",
+  "completedAt": "2026-12-07T15:22:53.905Z",
+  "added": 11,
+  "total": 327,
+  "tag": "photo-live-520726b5046f54bb",
+  "version": "ec57d8262a4b9c08",
+  "checked": 12,
   "held": {
     "ocr-watermark-or-copyright": 1
   },
-  "liveTotal": 316,
-  "playableTotal": 593,
-  "discovered": 227,
+  "liveTotal": 327,
+  "playableTotal": 604,
+  "discovered": 400,
   "providerFailures": []
 }

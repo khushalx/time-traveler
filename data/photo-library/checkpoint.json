@@ -1946,7 +1946,7 @@
       "source": "commons"
     },
     "b1baec9d9d53551c8995e87265de5c4a6f7f4dc779658d927f80a2147eaf0c73": {
-      "cursor": 50,
+      "cursor": 100,
       "done": false,
       "query": {
         "year": 1918,
@@ -4358,7 +4358,7 @@
       "source": "commons"
     },
     "0722ae0963f8af1f227ac9159cd1a21db60af196a5bc24c9d52da4acf52eec67": {
-      "cursor": 50,
+      "cursor": 100,
       "done": false,
       "query": {
         "year": 1912,
@@ -4403,7 +4403,7 @@
       "source": "commons"
     },
     "32d8eefae812d2036ccfcc6607a179f5ab42e1e90d1a8810b1dfe9b32c6235d5": {
-      "cursor": 50,
+      "cursor": 100,
       "done": false,
       "query": {
         "year": 1944,
@@ -4912,6 +4912,69 @@
       "query": {
         "year": 1974,
         "search": "China school intitle:1974 filetype:bitmap"
+      },
+      "source": "commons"
+    },
+    "4140d9fe2e56e4d0ebde530ea4b334b6a202033ccc3a348bc44669b0b9cd5f15": {
+      "cursor": 50,
+      "done": false,
+      "query": {
+        "year": 2004,
+        "search": "factory intitle:2004 filetype:bitmap"
+      },
+      "source": "commons"
+    },
+    "068adc6c77aceceda59ecbecbfc772ac0788130dfb19ac11e6cd9bf940ed59c8": {
+      "cursor": 50,
+      "done": false,
+      "query": {
+        "year": 1909,
+        "search": "music intitle:1909 filetype:bitmap"
+      },
+      "source": "commons"
+    },
+    "b932b86cb6a8f5daf95a349848f56d6309cbda8c26f0facd092f7a61b082d37e": {
+      "cursor": 50,
+      "done": false,
+      "query": {
+        "year": 1943,
+        "search": "city intitle:1943 filetype:bitmap"
+      },
+      "source": "commons"
+    },
+    "3deea94128c76d456a34da9d212d9a953363eef280ec3a8c6324fb7c22620195": {
+      "cursor": 50,
+      "done": false,
+      "query": {
+        "year": 1923,
+        "search": "street intitle:1923 filetype:bitmap"
+      },
+      "source": "commons"
+    },
+    "19048c56561177d2393e33c969426ae44b75cc76ac40e2473b0f0bd9f07bbeaf": {
+      "cursor": 50,
+      "done": false,
+      "query": {
+        "year": 1982,
+        "search": "family intitle:1982 filetype:bitmap"
+      },
+      "source": "commons"
+    },
+    "b6e078c60dc988a6cc3ff3721521a73872884514bad64d944b63335bbad4e087": {
+      "cursor": 50,
+      "done": false,
+      "query": {
+        "year": 1937,
+        "search": "market intitle:1937 filetype:bitmap"
+      },
+      "source": "commons"
+    },
+    "1bfb8a3606e3bb34e5672e04d2b07616590f2911ceccc0bafc2e4d56ade5ebe9": {
+      "cursor": 0,
+      "done": false,
+      "query": {
+        "year": 1992,
+        "search": "cars intitle:1992 filetype:bitmap"
       },
       "source": "commons"
     }
