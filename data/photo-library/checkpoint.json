@@ -803,7 +803,7 @@
       "source": "commons"
     },
     "91ee28d9ed1f100e5220de932b171971fe929b6e874ae6a7987d0f98dc6393de": {
-      "cursor": 100,
+      "cursor": 150,
       "done": false,
       "query": {
         "year": 1930,
@@ -1946,7 +1946,7 @@
       "source": "commons"
     },
     "b1baec9d9d53551c8995e87265de5c4a6f7f4dc779658d927f80a2147eaf0c73": {
-      "cursor": 100,
+      "cursor": 150,
       "done": false,
       "query": {
         "year": 1918,
@@ -5191,6 +5191,69 @@
       "query": {
         "year": 1918,
         "search": "Singapore music intitle:1918 filetype:bitmap"
+      },
+      "source": "commons"
+    },
+    "9510f59ef5fa80a105f29c21eca0157812a6ef1403eedef23d3263cd6ebf48c7": {
+      "cursor": 50,
+      "done": false,
+      "query": {
+        "year": 1921,
+        "search": "music intitle:1921 filetype:bitmap"
+      },
+      "source": "commons"
+    },
+    "955af9169019982ac77cc00148d2404cc07e46d87e19eea6211ec3d1d243f22b": {
+      "cursor": 50,
+      "done": false,
+      "query": {
+        "year": 1966,
+        "search": "city intitle:1966 filetype:bitmap"
+      },
+      "source": "commons"
+    },
+    "5db61595633c6d2051a7a1fc70d8cd49221d56eef909a743de678844e4e4293a": {
+      "cursor": 50,
+      "done": false,
+      "query": {
+        "year": 1938,
+        "search": "street intitle:1938 filetype:bitmap"
+      },
+      "source": "commons"
+    },
+    "d8d0e73e338017e6bf28e7fa5723e40cb0f6c0b26a9d15574e8dde766ebcac58": {
+      "cursor": 50,
+      "done": false,
+      "query": {
+        "year": 1926,
+        "search": "train intitle:1926 filetype:bitmap"
+      },
+      "source": "commons"
+    },
+    "cb344277e381417b3a508bd4b8c84be40eb362cbd75842f07bbfb6c920c8669f": {
+      "cursor": 50,
+      "done": false,
+      "query": {
+        "year": 1914,
+        "search": "family intitle:1914 filetype:bitmap"
+      },
+      "source": "commons"
+    },
+    "125d825aa3ed110ee7079ac5b774e8512939a57492141c1730044541bdb95ef0": {
+      "cursor": 50,
+      "done": false,
+      "query": {
+        "year": 1907,
+        "search": "cars intitle:1907 filetype:bitmap"
+      },
+      "source": "commons"
+    },
+    "7728943289c5ca9fc24fa0f63d212e58c5149d6885f110424956014dd47c4a2a": {
+      "cursor": 0,
+      "done": false,
+      "query": {
+        "year": 1929,
+        "search": "fashion intitle:1929 filetype:bitmap"
       },
       "source": "commons"
     }
