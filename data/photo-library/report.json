@@ -1,12 +1,12 @@
 {
   "policyVersion": 1,
-  "candidatesDiscovered": 17902,
+  "candidatesDiscovered": 18151,
   "importedApproved": 251,
   "existingCurated": 26,
   "totalPlayable": 627,
   "liveApproved": 350,
-  "rejected": 7137,
-  "pendingReview": 10164,
+  "rejected": 7249,
+  "pendingReview": 10301,
   "duplicatesRemoved": 13,
   "byDecade": {
     "1900s": 5,
@@ -45,23 +45,23 @@
     "Unspecified": 57
   },
   "reviewReasons": {
-    "ambiguous-or-missing-capture-date": 6174,
+    "ambiguous-or-missing-capture-date": 6253,
     "asset-validation-failed: Image dimensions or aspect ratio fail quality policy": 1,
     "collection-concentration-requires-review": 131,
-    "conflicting-or-approximate-context-date": 3921,
-    "discovery-year-conflicts-with-capture-date": 9974,
-    "extreme-aspect-ratio": 637,
-    "low-source-resolution": 3797,
+    "conflicting-or-approximate-context-date": 4011,
+    "discovery-year-conflicts-with-capture-date": 10141,
+    "extreme-aspect-ratio": 643,
+    "low-source-resolution": 3829,
     "missing-required-creator": 3,
     "object-creation-date-is-not-a-capture-date": 21,
-    "ocr-unavailable": 419,
-    "source-restrictions-require-review": 318,
-    "title-date-conflicts-with-capture-date": 3692,
-    "unclear-or-incompatible-rights": 10841,
-    "unsuitable-or-non-photographic-subject": 3374,
+    "ocr-unavailable": 418,
+    "source-restrictions-require-review": 339,
+    "title-date-conflicts-with-capture-date": 3778,
+    "unclear-or-incompatible-rights": 10988,
+    "unsuitable-or-non-photographic-subject": 3458,
     "Visual review rejected: redundant shoot coverage, visible dates or watermarks, insufficient period context, poor clarity, or non-photographic subject.": 167,
     "visual-duplicate": 13,
-    "visual-review-required": 419
+    "visual-review-required": 418
   },
   "failures": [
     {
