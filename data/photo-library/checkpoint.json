@@ -2243,7 +2243,7 @@
       "source": "commons"
     },
     "db0f50303b8092cb864db47178eb175d48d2cc295e94ed9fef84e9a2acc942d1": {
-      "cursor": 50,
+      "cursor": 100,
       "done": false,
       "query": {
         "year": 1925,
@@ -4952,7 +4952,7 @@
       "source": "commons"
     },
     "19048c56561177d2393e33c969426ae44b75cc76ac40e2473b0f0bd9f07bbeaf": {
-      "cursor": 50,
+      "cursor": 100,
       "done": false,
       "query": {
         "year": 1982,
@@ -5461,6 +5461,69 @@
       "query": {
         "year": 1924,
         "search": "Brazil market intitle:1924 filetype:bitmap"
+      },
+      "source": "commons"
+    },
+    "b2fd6f2b7c8f6dd8c23dd0905bc991a621f1916f947bfe97d19c0285acf668aa": {
+      "cursor": 50,
+      "done": false,
+      "query": {
+        "year": 1909,
+        "search": "train intitle:1909 filetype:bitmap"
+      },
+      "source": "commons"
+    },
+    "c68445dc7c94c55cb1de88249fbe7c534f60f3e0db9f24b79b56330edc108883": {
+      "cursor": 50,
+      "done": false,
+      "query": {
+        "year": 1939,
+        "search": "market intitle:1939 filetype:bitmap"
+      },
+      "source": "commons"
+    },
+    "37762c2af8fdf8271669f463cb07a9b17f62bfa0eba88b65ec3cbd338948dbb5": {
+      "cursor": 50,
+      "done": false,
+      "query": {
+        "year": 1913,
+        "search": "cars intitle:1913 filetype:bitmap"
+      },
+      "source": "commons"
+    },
+    "753e57cd25c6e7b29e4e87396cacebf4e20cf8246d3d52da8ca1d8aedb7653c7": {
+      "cursor": 50,
+      "done": false,
+      "query": {
+        "year": 1921,
+        "search": "school intitle:1921 filetype:bitmap"
+      },
+      "source": "commons"
+    },
+    "58dd2ea75157851fc40e8f12bd6dbeed54b5fffbdff7ef30f027092729e6bc72": {
+      "cursor": 50,
+      "done": false,
+      "query": {
+        "year": 1918,
+        "search": "fashion intitle:1918 filetype:bitmap"
+      },
+      "source": "commons"
+    },
+    "e4559fb164bd0377f2d5d003d92a4551ce1b1cfc9dc575e435e08b60bfdd4b55": {
+      "cursor": 50,
+      "done": false,
+      "query": {
+        "year": 1910,
+        "search": "factory intitle:1910 filetype:bitmap"
+      },
+      "source": "commons"
+    },
+    "e813f081588363b98035cb7a1fe785851987c772495df3fe1c1dd3a3ef6f1781": {
+      "cursor": 0,
+      "done": false,
+      "query": {
+        "year": 1944,
+        "search": "city intitle:1944 filetype:bitmap"
       },
       "source": "commons"
     }
