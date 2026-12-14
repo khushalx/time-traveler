@@ -1,16 +1,35 @@
 {
-  "sequence": 52,
+  "sequence": 53,
   "policy": "commons-auto-v1",
-  "startedAt": "2026-12-13T19:03:20.166Z",
-  "completedAt": "2026-12-13T19:11:16.414Z",
-  "added": 4,
-  "total": 354,
-  "tag": "photo-live-b149140a4e34c544",
-  "version": "4010f9383ada78eb",
-  "checked": 4,
+  "startedAt": "2026-12-14T20:49:42.126Z",
+  "completedAt": "2026-12-14T20:54:25.897Z",
+  "added": 1,
+  "total": 355,
+  "tag": "photo-live-870bbd8efaf0bb5f",
+  "version": "d6efeff79640b037",
+  "checked": 1,
   "held": {},
-  "liveTotal": 354,
-  "playableTotal": 631,
-  "discovered": 400,
-  "providerFailures": []
+  "liveTotal": 355,
+  "playableTotal": 632,
+  "discovered": 242,
+  "providerFailures": [
+    {
+      "source": "commons",
+      "query": "Kenya fashion intitle:1942 filetype:bitmap",
+      "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
+      "at": "2026-12-14T20:52:20.926Z"
+    },
+    {
+      "source": "commons",
+      "query": "France city intitle:1922 filetype:bitmap",
+      "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
+      "at": "2026-12-14T20:52:37.669Z"
+    },
+    {
+      "source": "commons",
+      "query": "Brazil market intitle:1931 filetype:bitmap",
+      "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
+      "at": "2026-12-14T20:53:40.692Z"
+    }
+  ]
 }
