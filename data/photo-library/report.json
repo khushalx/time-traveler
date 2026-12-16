@@ -1,12 +1,12 @@
 {
   "policyVersion": 1,
-  "candidatesDiscovered": 18793,
+  "candidatesDiscovered": 18960,
   "importedApproved": 251,
   "existingCurated": 26,
-  "totalPlayable": 632,
-  "liveApproved": 355,
-  "rejected": 7553,
-  "pendingReview": 10634,
+  "totalPlayable": 633,
+  "liveApproved": 356,
+  "rejected": 7616,
+  "pendingReview": 10737,
   "duplicatesRemoved": 15,
   "byDecade": {
     "1900s": 5,
@@ -45,20 +45,20 @@
     "Unspecified": 57
   },
   "reviewReasons": {
-    "ambiguous-or-missing-capture-date": 6478,
+    "ambiguous-or-missing-capture-date": 6568,
     "asset-validation-failed: Image dimensions or aspect ratio fail quality policy": 1,
     "collection-concentration-requires-review": 131,
-    "conflicting-or-approximate-context-date": 4209,
-    "discovery-year-conflicts-with-capture-date": 10510,
-    "extreme-aspect-ratio": 675,
-    "low-source-resolution": 3970,
+    "conflicting-or-approximate-context-date": 4248,
+    "discovery-year-conflicts-with-capture-date": 10615,
+    "extreme-aspect-ratio": 680,
+    "low-source-resolution": 4005,
     "missing-required-creator": 3,
     "object-creation-date-is-not-a-capture-date": 21,
     "ocr-unavailable": 432,
-    "source-restrictions-require-review": 339,
-    "title-date-conflicts-with-capture-date": 3925,
-    "unclear-or-incompatible-rights": 11433,
-    "unsuitable-or-non-photographic-subject": 3627,
+    "source-restrictions-require-review": 345,
+    "title-date-conflicts-with-capture-date": 3941,
+    "unclear-or-incompatible-rights": 11526,
+    "unsuitable-or-non-photographic-subject": 3655,
     "Visual review rejected: redundant shoot coverage, visible dates or watermarks, insufficient period context, poor clarity, or non-photographic subject.": 167,
     "visual-duplicate": 15,
     "visual-review-required": 432
@@ -123,6 +123,12 @@
       "query": "Brazil market intitle:1931 filetype:bitmap",
       "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
       "at": "2026-12-14T20:53:40.692Z"
+    },
+    {
+      "source": "commons",
+      "query": "Singapore music intitle:1922 filetype:bitmap",
+      "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
+      "at": "2026-12-16T00:21:42.578Z"
     }
   ],
   "sourceStatus": {

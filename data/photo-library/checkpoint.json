@@ -947,7 +947,7 @@
       "source": "commons"
     },
     "142371ae0dda499f2a194f564f430ecb0f1959954e8727e69db1b105e735f529": {
-      "cursor": 50,
+      "cursor": 100,
       "done": false,
       "query": {
         "year": 1996,
@@ -5634,6 +5634,105 @@
         "search": "Australia fashion intitle:1908 filetype:bitmap"
       },
       "source": "commons"
+    },
+    "95be71dca7524e071f6c2e8d995481ce4ab6349dbb8701850d0eec22812aace7": {
+      "cursor": 0,
+      "done": true,
+      "query": {
+        "year": 1908,
+        "search": "China school intitle:1908 filetype:bitmap"
+      },
+      "source": "commons"
+    },
+    "fa139e9aef76ffeb10cb8843053ec24a6663bf8de5f18948a04cb7781bdc5c65": {
+      "cursor": 0,
+      "done": true,
+      "query": {
+        "year": 1903,
+        "search": "Kenya fashion intitle:1903 filetype:bitmap"
+      },
+      "source": "commons"
+    },
+    "8f4f677793196c0b7bf9c6bd833ea5558dbdba4c76c4bce512dfb83a476f64dd": {
+      "cursor": 0,
+      "done": true,
+      "query": {
+        "year": 1924,
+        "search": "New York factory intitle:1924 filetype:bitmap"
+      },
+      "source": "commons"
+    },
+    "ed9c28a3fad4e4ddbc65c1549abe232e84e9a1d04fb640a3c78a85c10d51cf2a": {
+      "cursor": 50,
+      "done": false,
+      "query": {
+        "year": 1937,
+        "search": "France city intitle:1937 filetype:bitmap"
+      },
+      "source": "commons"
+    },
+    "811aa8f1343ccecf933dcd6864473ad5249740173447bce28927ad4cd6c09f16": {
+      "cursor": 0,
+      "done": true,
+      "query": {
+        "year": 1944,
+        "search": "India street intitle:1944 filetype:bitmap"
+      },
+      "source": "commons"
+    },
+    "619a0706a22e3458aa8b99482ff1f0bf758082e072a54f9d83351ac64df77926": {
+      "cursor": 0,
+      "done": true,
+      "query": {
+        "year": 1909,
+        "search": "Egypt family intitle:1909 filetype:bitmap"
+      },
+      "source": "commons"
+    },
+    "1ea3460022643c1c52de1af260e87023fa3ddcbace2adf318680206636a9d755": {
+      "cursor": 0,
+      "done": true,
+      "query": {
+        "year": 1942,
+        "search": "Brazil market intitle:1942 filetype:bitmap"
+      },
+      "source": "commons"
+    },
+    "27e311ab81da1dc30406b54a004d63a0e97efc4f99216c23a626cf5423b6285b": {
+      "cursor": 0,
+      "done": true,
+      "query": {
+        "year": 1929,
+        "search": "Mexico school intitle:1929 filetype:bitmap"
+      },
+      "source": "commons"
+    },
+    "de20495f9209b15be997274e9c2922d893de3d7307d5adadcf1291283a14c759": {
+      "cursor": 0,
+      "done": true,
+      "query": {
+        "year": 1925,
+        "search": "Australia fashion intitle:1925 filetype:bitmap"
+      },
+      "source": "commons"
+    },
+    "4ba7caf0442214cbec16667cf4d807189e4ce10299bb4739d1ac61c16f128635": {
+      "cursor": 0,
+      "done": true,
+      "query": {
+        "year": 1921,
+        "search": "China factory intitle:1921 filetype:bitmap"
+      },
+      "source": "commons"
+    },
+    "073c592f441be250236d770ef86de3767927804e32c20dac88cd1dab71718e9d": {
+      "cursor": 0,
+      "done": true,
+      "query": {
+        "year": 1911,
+        "search": "Kenya music intitle:1911 filetype:bitmap"
+      },
+      "source": "commons"
     }
   },
   "failures": [
@@ -5696,6 +5795,12 @@
       "query": "Brazil market intitle:1931 filetype:bitmap",
       "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
       "at": "2026-12-14T20:53:40.692Z"
+    },
+    {
+      "source": "commons",
+      "query": "Singapore music intitle:1922 filetype:bitmap",
+      "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
+      "at": "2026-12-16T00:21:42.578Z"
     }
   ]
 }
