@@ -1,23 +1,47 @@
 {
-  "sequence": 54,
+  "sequence": 55,
   "policy": "commons-auto-v1",
-  "startedAt": "2026-12-16T00:21:19.593Z",
-  "completedAt": "2026-12-16T00:24:02.809Z",
-  "added": 1,
-  "total": 356,
-  "tag": "photo-live-10f95866d21b2740",
-  "version": "ed534e7898837056",
-  "checked": 1,
+  "startedAt": "2026-12-16T15:23:02.483Z",
+  "completedAt": "2026-12-16T15:30:59.582Z",
+  "added": 8,
+  "total": 364,
+  "tag": "photo-live-3117ffdf8244da0a",
+  "version": "82af69bee28f3ba1",
+  "checked": 8,
   "held": {},
-  "liveTotal": 356,
-  "playableTotal": 633,
-  "discovered": 167,
+  "liveTotal": 364,
+  "playableTotal": 641,
+  "discovered": 400,
   "providerFailures": [
     {
       "source": "commons",
-      "query": "Singapore music intitle:1922 filetype:bitmap",
+      "query": "factory intitle:1944 filetype:bitmap",
       "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
-      "at": "2026-12-16T00:21:42.578Z"
+      "at": "2026-12-16T15:23:06.973Z"
+    },
+    {
+      "source": "commons",
+      "query": "street intitle:1903 filetype:bitmap",
+      "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
+      "at": "2026-12-16T15:24:43.382Z"
+    },
+    {
+      "source": "commons",
+      "query": "train intitle:1909 filetype:bitmap",
+      "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
+      "at": "2026-12-16T15:24:44.420Z"
+    },
+    {
+      "source": "commons",
+      "query": "family intitle:1914 filetype:bitmap",
+      "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
+      "at": "2026-12-16T15:24:45.518Z"
+    },
+    {
+      "source": "commons",
+      "query": "school intitle:1931 filetype:bitmap",
+      "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
+      "at": "2026-12-16T15:26:17.248Z"
     }
   ]
 }

@@ -1046,7 +1046,7 @@
       "source": "commons"
     },
     "b8be5d2bf91b72d371c09de58e0f6914a94836dfab60860235c06ea0bad823c1": {
-      "cursor": 50,
+      "cursor": 100,
       "done": false,
       "query": {
         "year": 1911,
@@ -4673,7 +4673,7 @@
       "source": "commons"
     },
     "c759790b557ccde0445eefaf34bce8815fc16af195717e24331b8d3d908046ac": {
-      "cursor": 50,
+      "cursor": 100,
       "done": false,
       "query": {
         "year": 1908,
@@ -5204,7 +5204,7 @@
       "source": "commons"
     },
     "955af9169019982ac77cc00148d2404cc07e46d87e19eea6211ec3d1d243f22b": {
-      "cursor": 50,
+      "cursor": 100,
       "done": false,
       "query": {
         "year": 1966,
@@ -5733,6 +5733,51 @@
         "search": "Kenya music intitle:1911 filetype:bitmap"
       },
       "source": "commons"
+    },
+    "eae000720950434d7f75a669b7431eea39e69a68f8ff180055843fff7b569dfa": {
+      "cursor": 50,
+      "done": false,
+      "query": {
+        "year": 1918,
+        "search": "market intitle:1918 filetype:bitmap"
+      },
+      "source": "commons"
+    },
+    "63a2f580f0902569d9aff04e435c04ab8176dfff3e09a357830e767f8629e4bc": {
+      "cursor": 50,
+      "done": false,
+      "query": {
+        "year": 1941,
+        "search": "fashion intitle:1941 filetype:bitmap"
+      },
+      "source": "commons"
+    },
+    "f007e6bc5456ed8f558a44a0d02816dac10ae4a724e9b35301c7070e63c33336": {
+      "cursor": 50,
+      "done": false,
+      "query": {
+        "year": 1929,
+        "search": "factory intitle:1929 filetype:bitmap"
+      },
+      "source": "commons"
+    },
+    "2c05ed44c00b1e7bf6e66eff09006495422a3541906babaddf8d04a4cf5ff0ba": {
+      "cursor": 50,
+      "done": false,
+      "query": {
+        "year": 1996,
+        "search": "music intitle:1996 filetype:bitmap"
+      },
+      "source": "commons"
+    },
+    "6138bfda8ec8b63bf56df225c11ae9140d43ddea66a4fceb65996131d5e65fdb": {
+      "cursor": 50,
+      "done": false,
+      "query": {
+        "year": 1924,
+        "search": "city intitle:1924 filetype:bitmap"
+      },
+      "source": "commons"
     }
   },
   "failures": [
@@ -5801,6 +5846,54 @@
       "query": "Singapore music intitle:1922 filetype:bitmap",
       "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
       "at": "2026-12-16T00:21:42.578Z"
+    },
+    {
+      "source": "commons",
+      "query": "cars intitle:1939 filetype:bitmap",
+      "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
+      "at": "2026-12-16T15:23:03.779Z"
+    },
+    {
+      "source": "commons",
+      "query": "school intitle:1906 filetype:bitmap",
+      "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
+      "at": "2026-12-16T15:23:04.751Z"
+    },
+    {
+      "source": "commons",
+      "query": "fashion intitle:1921 filetype:bitmap",
+      "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
+      "at": "2026-12-16T15:23:05.850Z"
+    },
+    {
+      "source": "commons",
+      "query": "factory intitle:1944 filetype:bitmap",
+      "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
+      "at": "2026-12-16T15:23:06.973Z"
+    },
+    {
+      "source": "commons",
+      "query": "street intitle:1903 filetype:bitmap",
+      "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
+      "at": "2026-12-16T15:24:43.382Z"
+    },
+    {
+      "source": "commons",
+      "query": "train intitle:1909 filetype:bitmap",
+      "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
+      "at": "2026-12-16T15:24:44.420Z"
+    },
+    {
+      "source": "commons",
+      "query": "family intitle:1914 filetype:bitmap",
+      "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
+      "at": "2026-12-16T15:24:45.518Z"
+    },
+    {
+      "source": "commons",
+      "query": "school intitle:1931 filetype:bitmap",
+      "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
+      "at": "2026-12-16T15:26:17.248Z"
     }
   ]
 }

@@ -1,12 +1,12 @@
 {
   "policyVersion": 1,
-  "candidatesDiscovered": 18960,
+  "candidatesDiscovered": 19360,
   "importedApproved": 251,
   "existingCurated": 26,
-  "totalPlayable": 633,
-  "liveApproved": 356,
-  "rejected": 7616,
-  "pendingReview": 10737,
+  "totalPlayable": 641,
+  "liveApproved": 364,
+  "rejected": 7735,
+  "pendingReview": 11010,
   "duplicatesRemoved": 15,
   "byDecade": {
     "1900s": 5,
@@ -45,23 +45,23 @@
     "Unspecified": 57
   },
   "reviewReasons": {
-    "ambiguous-or-missing-capture-date": 6568,
+    "ambiguous-or-missing-capture-date": 6779,
     "asset-validation-failed: Image dimensions or aspect ratio fail quality policy": 1,
     "collection-concentration-requires-review": 131,
-    "conflicting-or-approximate-context-date": 4248,
-    "discovery-year-conflicts-with-capture-date": 10615,
-    "extreme-aspect-ratio": 680,
-    "low-source-resolution": 4005,
+    "conflicting-or-approximate-context-date": 4347,
+    "discovery-year-conflicts-with-capture-date": 10872,
+    "extreme-aspect-ratio": 687,
+    "low-source-resolution": 4079,
     "missing-required-creator": 3,
     "object-creation-date-is-not-a-capture-date": 21,
-    "ocr-unavailable": 432,
-    "source-restrictions-require-review": 345,
-    "title-date-conflicts-with-capture-date": 3941,
-    "unclear-or-incompatible-rights": 11526,
-    "unsuitable-or-non-photographic-subject": 3655,
+    "ocr-unavailable": 450,
+    "source-restrictions-require-review": 352,
+    "title-date-conflicts-with-capture-date": 3986,
+    "unclear-or-incompatible-rights": 11850,
+    "unsuitable-or-non-photographic-subject": 3703,
     "Visual review rejected: redundant shoot coverage, visible dates or watermarks, insufficient period context, poor clarity, or non-photographic subject.": 167,
     "visual-duplicate": 15,
-    "visual-review-required": 432
+    "visual-review-required": 450
   },
   "failures": [
     {
@@ -129,6 +129,54 @@
       "query": "Singapore music intitle:1922 filetype:bitmap",
       "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
       "at": "2026-12-16T00:21:42.578Z"
+    },
+    {
+      "source": "commons",
+      "query": "cars intitle:1939 filetype:bitmap",
+      "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
+      "at": "2026-12-16T15:23:03.779Z"
+    },
+    {
+      "source": "commons",
+      "query": "school intitle:1906 filetype:bitmap",
+      "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
+      "at": "2026-12-16T15:23:04.751Z"
+    },
+    {
+      "source": "commons",
+      "query": "fashion intitle:1921 filetype:bitmap",
+      "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
+      "at": "2026-12-16T15:23:05.850Z"
+    },
+    {
+      "source": "commons",
+      "query": "factory intitle:1944 filetype:bitmap",
+      "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
+      "at": "2026-12-16T15:23:06.973Z"
+    },
+    {
+      "source": "commons",
+      "query": "street intitle:1903 filetype:bitmap",
+      "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
+      "at": "2026-12-16T15:24:43.382Z"
+    },
+    {
+      "source": "commons",
+      "query": "train intitle:1909 filetype:bitmap",
+      "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
+      "at": "2026-12-16T15:24:44.420Z"
+    },
+    {
+      "source": "commons",
+      "query": "family intitle:1914 filetype:bitmap",
+      "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
+      "at": "2026-12-16T15:24:45.518Z"
+    },
+    {
+      "source": "commons",
+      "query": "school intitle:1931 filetype:bitmap",
+      "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
+      "at": "2026-12-16T15:26:17.248Z"
     }
   ],
   "sourceStatus": {
