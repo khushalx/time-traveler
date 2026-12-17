@@ -1,47 +1,47 @@
 {
-  "sequence": 55,
+  "sequence": 56,
   "policy": "commons-auto-v1",
-  "startedAt": "2026-12-16T15:23:02.483Z",
-  "completedAt": "2026-12-16T15:30:59.582Z",
-  "added": 8,
-  "total": 364,
-  "tag": "photo-live-3117ffdf8244da0a",
-  "version": "82af69bee28f3ba1",
-  "checked": 8,
+  "startedAt": "2026-12-17T10:57:53.984Z",
+  "completedAt": "2026-12-17T11:01:11.101Z",
+  "added": 1,
+  "total": 365,
+  "tag": "photo-live-03c904647cc531f7",
+  "version": "c373beb3ad64f4ec",
+  "checked": 1,
   "held": {},
-  "liveTotal": 364,
-  "playableTotal": 641,
-  "discovered": 400,
+  "liveTotal": 365,
+  "playableTotal": 642,
+  "discovered": 178,
   "providerFailures": [
     {
       "source": "commons",
-      "query": "factory intitle:1944 filetype:bitmap",
+      "query": "Japan market intitle:1929 filetype:bitmap",
       "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
-      "at": "2026-12-16T15:23:06.973Z"
+      "at": "2026-12-17T11:00:09.838Z"
     },
     {
       "source": "commons",
-      "query": "street intitle:1903 filetype:bitmap",
+      "query": "Brazil school intitle:1932 filetype:bitmap",
       "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
-      "at": "2026-12-16T15:24:43.382Z"
+      "at": "2026-12-17T11:00:12.157Z"
     },
     {
       "source": "commons",
-      "query": "train intitle:1909 filetype:bitmap",
+      "query": "Mexico factory intitle:1951 filetype:bitmap",
       "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
-      "at": "2026-12-16T15:24:44.420Z"
+      "at": "2026-12-17T11:00:12.933Z"
     },
     {
       "source": "commons",
-      "query": "family intitle:1914 filetype:bitmap",
+      "query": "Australia music intitle:1937 filetype:bitmap",
       "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
-      "at": "2026-12-16T15:24:45.518Z"
+      "at": "2026-12-17T11:00:14.275Z"
     },
     {
       "source": "commons",
-      "query": "school intitle:1931 filetype:bitmap",
+      "query": "China city intitle:1927 filetype:bitmap",
       "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
-      "at": "2026-12-16T15:26:17.248Z"
+      "at": "2026-12-17T11:00:15.145Z"
     }
   ]
 }
