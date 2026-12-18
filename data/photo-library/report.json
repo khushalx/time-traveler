@@ -1,12 +1,12 @@
 {
   "policyVersion": 1,
-  "candidatesDiscovered": 19538,
+  "candidatesDiscovered": 19707,
   "importedApproved": 251,
   "existingCurated": 26,
-  "totalPlayable": 642,
-  "liveApproved": 365,
-  "rejected": 7823,
-  "pendingReview": 11099,
+  "totalPlayable": 646,
+  "liveApproved": 369,
+  "rejected": 7860,
+  "pendingReview": 11227,
   "duplicatesRemoved": 15,
   "byDecade": {
     "1900s": 5,
@@ -45,157 +45,25 @@
     "Unspecified": 57
   },
   "reviewReasons": {
-    "ambiguous-or-missing-capture-date": 6857,
+    "ambiguous-or-missing-capture-date": 6926,
     "asset-validation-failed: Image dimensions or aspect ratio fail quality policy": 1,
     "collection-concentration-requires-review": 131,
-    "conflicting-or-approximate-context-date": 4388,
-    "discovery-year-conflicts-with-capture-date": 10969,
-    "extreme-aspect-ratio": 696,
-    "low-source-resolution": 4104,
+    "conflicting-or-approximate-context-date": 4414,
+    "discovery-year-conflicts-with-capture-date": 11104,
+    "extreme-aspect-ratio": 700,
+    "low-source-resolution": 4128,
     "missing-required-creator": 3,
     "object-creation-date-is-not-a-capture-date": 21,
-    "ocr-unavailable": 444,
-    "source-restrictions-require-review": 352,
-    "title-date-conflicts-with-capture-date": 4022,
-    "unclear-or-incompatible-rights": 11994,
-    "unsuitable-or-non-photographic-subject": 3770,
+    "ocr-unavailable": 449,
+    "source-restrictions-require-review": 375,
+    "title-date-conflicts-with-capture-date": 4087,
+    "unclear-or-incompatible-rights": 12079,
+    "unsuitable-or-non-photographic-subject": 3784,
     "Visual review rejected: redundant shoot coverage, visible dates or watermarks, insufficient period context, poor clarity, or non-photographic subject.": 167,
     "visual-duplicate": 15,
-    "visual-review-required": 444
+    "visual-review-required": 449
   },
   "failures": [
-    {
-      "source": "commons",
-      "query": "city intitle:1974 filetype:bitmap",
-      "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
-      "at": "2026-10-28T10:35:17.759Z"
-    },
-    {
-      "source": "commons",
-      "id": "commons-102922640",
-      "message": "Image dimensions or aspect ratio fail quality policy",
-      "at": "2026-10-28T10:36:51.946Z"
-    },
-    {
-      "source": "commons",
-      "query": "Australia music intitle:1981 filetype:bitmap",
-      "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
-      "at": "2026-10-29T10:56:07.236Z"
-    },
-    {
-      "source": "commons",
-      "query": "China city intitle:1923 filetype:bitmap",
-      "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
-      "at": "2026-10-29T10:56:07.940Z"
-    },
-    {
-      "source": "commons",
-      "query": "Kenya street intitle:1926 filetype:bitmap",
-      "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
-      "at": "2026-10-29T10:56:09.022Z"
-    },
-    {
-      "source": "commons",
-      "query": "Australia music intitle:1952 filetype:bitmap",
-      "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
-      "at": "2026-10-30T10:53:11.436Z"
-    },
-    {
-      "source": "commons",
-      "query": "Brazil city intitle:1902 filetype:bitmap",
-      "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
-      "at": "2026-11-23T14:38:13.104Z"
-    },
-    {
-      "source": "commons",
-      "query": "Kenya fashion intitle:1942 filetype:bitmap",
-      "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
-      "at": "2026-12-14T20:52:20.926Z"
-    },
-    {
-      "source": "commons",
-      "query": "France city intitle:1922 filetype:bitmap",
-      "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
-      "at": "2026-12-14T20:52:37.669Z"
-    },
-    {
-      "source": "commons",
-      "query": "Brazil market intitle:1931 filetype:bitmap",
-      "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
-      "at": "2026-12-14T20:53:40.692Z"
-    },
-    {
-      "source": "commons",
-      "query": "Singapore music intitle:1922 filetype:bitmap",
-      "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
-      "at": "2026-12-16T00:21:42.578Z"
-    },
-    {
-      "source": "commons",
-      "query": "cars intitle:1939 filetype:bitmap",
-      "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
-      "at": "2026-12-16T15:23:03.779Z"
-    },
-    {
-      "source": "commons",
-      "query": "school intitle:1906 filetype:bitmap",
-      "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
-      "at": "2026-12-16T15:23:04.751Z"
-    },
-    {
-      "source": "commons",
-      "query": "fashion intitle:1921 filetype:bitmap",
-      "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
-      "at": "2026-12-16T15:23:05.850Z"
-    },
-    {
-      "source": "commons",
-      "query": "factory intitle:1944 filetype:bitmap",
-      "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
-      "at": "2026-12-16T15:23:06.973Z"
-    },
-    {
-      "source": "commons",
-      "query": "street intitle:1903 filetype:bitmap",
-      "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
-      "at": "2026-12-16T15:24:43.382Z"
-    },
-    {
-      "source": "commons",
-      "query": "train intitle:1909 filetype:bitmap",
-      "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
-      "at": "2026-12-16T15:24:44.420Z"
-    },
-    {
-      "source": "commons",
-      "query": "family intitle:1914 filetype:bitmap",
-      "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
-      "at": "2026-12-16T15:24:45.518Z"
-    },
-    {
-      "source": "commons",
-      "query": "school intitle:1931 filetype:bitmap",
-      "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
-      "at": "2026-12-16T15:26:17.248Z"
-    },
-    {
-      "source": "commons",
-      "query": "Egypt family intitle:1913 filetype:bitmap",
-      "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
-      "at": "2026-12-17T10:59:47.102Z"
-    },
-    {
-      "source": "commons",
-      "query": "Brazil market intitle:1910 filetype:bitmap",
-      "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
-      "at": "2026-12-17T10:59:48.710Z"
-    },
-    {
-      "source": "commons",
-      "query": "London cars intitle:1966 filetype:bitmap",
-      "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
-      "at": "2026-12-17T10:59:49.456Z"
-    },
     {
       "source": "commons",
       "query": "New York city intitle:1942 filetype:bitmap",
@@ -243,6 +111,138 @@
       "query": "China city intitle:1927 filetype:bitmap",
       "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
       "at": "2026-12-17T11:00:15.145Z"
+    },
+    {
+      "source": "commons",
+      "query": "Kenya fashion intitle:1939 filetype:bitmap",
+      "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
+      "at": "2026-12-18T10:31:44.431Z"
+    },
+    {
+      "source": "commons",
+      "query": "New York factory intitle:1903 filetype:bitmap",
+      "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
+      "at": "2026-12-18T10:31:45.172Z"
+    },
+    {
+      "source": "commons",
+      "query": "France city intitle:1914 filetype:bitmap",
+      "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
+      "at": "2026-12-18T10:31:47.365Z"
+    },
+    {
+      "source": "commons",
+      "query": "Japan train intitle:1908 filetype:bitmap",
+      "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
+      "at": "2026-12-18T10:31:59.051Z"
+    },
+    {
+      "source": "commons",
+      "query": "Egypt family intitle:1910 filetype:bitmap",
+      "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
+      "at": "2026-12-18T10:32:00.107Z"
+    },
+    {
+      "source": "commons",
+      "query": "Brazil market intitle:1911 filetype:bitmap",
+      "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
+      "at": "2026-12-18T10:32:01.235Z"
+    },
+    {
+      "source": "commons",
+      "query": "London cars intitle:1942 filetype:bitmap",
+      "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
+      "at": "2026-12-18T10:32:02.630Z"
+    },
+    {
+      "source": "commons",
+      "query": "Australia fashion intitle:1913 filetype:bitmap",
+      "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
+      "at": "2026-12-18T10:32:03.728Z"
+    },
+    {
+      "source": "commons",
+      "query": "China factory intitle:1931 filetype:bitmap",
+      "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
+      "at": "2026-12-18T10:32:04.475Z"
+    },
+    {
+      "source": "commons",
+      "query": "Kenya music intitle:1909 filetype:bitmap",
+      "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
+      "at": "2026-12-18T10:32:05.572Z"
+    },
+    {
+      "source": "commons",
+      "query": "Singapore street intitle:1906 filetype:bitmap",
+      "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
+      "at": "2026-12-18T10:32:55.487Z"
+    },
+    {
+      "source": "commons",
+      "query": "India family intitle:1907 filetype:bitmap",
+      "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
+      "at": "2026-12-18T10:33:52.324Z"
+    },
+    {
+      "source": "commons",
+      "query": "Egypt cars intitle:1924 filetype:bitmap",
+      "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
+      "at": "2026-12-18T10:33:57.773Z"
+    },
+    {
+      "source": "commons",
+      "query": "Mexico factory intitle:1964 filetype:bitmap",
+      "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
+      "at": "2026-12-18T10:34:02.682Z"
+    },
+    {
+      "source": "commons",
+      "query": "Australia music intitle:1950 filetype:bitmap",
+      "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
+      "at": "2026-12-18T10:34:04.130Z"
+    },
+    {
+      "source": "commons",
+      "query": "China city intitle:1930 filetype:bitmap",
+      "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
+      "at": "2026-12-18T10:34:04.873Z"
+    },
+    {
+      "source": "commons",
+      "query": "Kenya street intitle:2006 filetype:bitmap",
+      "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
+      "at": "2026-12-18T10:34:06.325Z"
+    },
+    {
+      "source": "commons",
+      "query": "New York train intitle:2011 filetype:bitmap",
+      "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
+      "at": "2026-12-18T10:34:07.316Z"
+    },
+    {
+      "source": "commons",
+      "query": "Singapore family intitle:1972 filetype:bitmap",
+      "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
+      "at": "2026-12-18T10:34:08.397Z"
+    },
+    {
+      "source": "commons",
+      "query": "Japan school intitle:1915 filetype:bitmap",
+      "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
+      "at": "2026-12-18T10:34:53.565Z"
+    },
+    {
+      "source": "commons",
+      "query": "Egypt fashion intitle:2007 filetype:bitmap",
+      "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
+      "at": "2026-12-18T10:34:54.807Z"
+    },
+    {
+      "source": "commons",
+      "query": "Australia street intitle:1947 filetype:bitmap",
+      "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
+      "at": "2026-12-18T10:35:23.230Z"
     }
   ],
   "sourceStatus": {
