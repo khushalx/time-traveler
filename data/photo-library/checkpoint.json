@@ -1812,7 +1812,7 @@
     },
     "45f4d7191d87e12147aac3b58ad04355d579703f788d09e20af4a9786bb9c12e": {
       "cursor": 50,
-      "done": false,
+      "done": true,
       "query": {
         "year": 1925,
         "search": "France train intitle:1925 filetype:bitmap"
@@ -5807,7 +5807,7 @@
       "source": "commons"
     },
     "96ba5e9949c587919ab4e507abb818bab6590cc2d6fc396b7d6a83bf752ea786": {
-      "cursor": 50,
+      "cursor": 100,
       "done": false,
       "query": {
         "year": 1906,
@@ -6163,6 +6163,96 @@
       "query": {
         "year": 1983,
         "search": "France factory intitle:1983 filetype:bitmap"
+      },
+      "source": "commons"
+    },
+    "3a0b558b300547a0f2f3e942a20e35ec400c38ea70fc206759f563742413c8ff": {
+      "cursor": 0,
+      "done": true,
+      "query": {
+        "year": 1913,
+        "search": "Brazil market intitle:1913 filetype:bitmap"
+      },
+      "source": "commons"
+    },
+    "9806fe80fa7f0abee6181665caa12d3558b68d4bf79ccc71d01798a0d7400b50": {
+      "cursor": 0,
+      "done": true,
+      "query": {
+        "year": 1922,
+        "search": "London cars intitle:1922 filetype:bitmap"
+      },
+      "source": "commons"
+    },
+    "dab7515fb95b72187d8fb536a7a5456f5600b0f047019ad3a4d3b9b69af74e2a": {
+      "cursor": 0,
+      "done": true,
+      "query": {
+        "year": 1921,
+        "search": "Mexico school intitle:1921 filetype:bitmap"
+      },
+      "source": "commons"
+    },
+    "fbdfa88b113bae432b4c9969f3591d65253b2890ba312ce2d9d0b77670b6542b": {
+      "cursor": 0,
+      "done": true,
+      "query": {
+        "year": 1942,
+        "search": "Australia fashion intitle:1942 filetype:bitmap"
+      },
+      "source": "commons"
+    },
+    "ea0f4ff14ff843e3091eb4e474b7959d2094971705e655924ceb6f8bd5ef945f": {
+      "cursor": 50,
+      "done": false,
+      "query": {
+        "year": 1908,
+        "search": "New York city intitle:1908 filetype:bitmap"
+      },
+      "source": "commons"
+    },
+    "5e97454fd0e23d71b4032579a648c4e882bc47bed283d05a405b5316ebfe06df": {
+      "cursor": 0,
+      "done": true,
+      "query": {
+        "year": 1910,
+        "search": "Singapore street intitle:1910 filetype:bitmap"
+      },
+      "source": "commons"
+    },
+    "85f4b28e0cb3e14e953ba7040536f3e1e31138117566bab9112921cf10ebadca": {
+      "cursor": 0,
+      "done": true,
+      "query": {
+        "year": 1951,
+        "search": "Egypt cars intitle:1951 filetype:bitmap"
+      },
+      "source": "commons"
+    },
+    "c4ac26591024d72ed62e1c79a4d525d97ac0c6a15e25b55bc03b51e1b0d0135d": {
+      "cursor": 0,
+      "done": true,
+      "query": {
+        "year": 1915,
+        "search": "Brazil school intitle:1915 filetype:bitmap"
+      },
+      "source": "commons"
+    },
+    "2ef59b8cf5456c412b5329c590a324fe3af67a7f8ffa76a2033713a5a48c89a0": {
+      "cursor": 50,
+      "done": false,
+      "query": {
+        "year": 2016,
+        "search": "Australia music intitle:2016 filetype:bitmap"
+      },
+      "source": "commons"
+    },
+    "6d3f49f83a236f5adfefb3dcb876c853076ab96977223f6562882733e8c4ec26": {
+      "cursor": 50,
+      "done": false,
+      "query": {
+        "year": 1989,
+        "search": "China city intitle:1989 filetype:bitmap"
       },
       "source": "commons"
     }
@@ -6737,6 +6827,54 @@
       "query": "Singapore fashion intitle:1936 filetype:bitmap",
       "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
       "at": "2026-12-20T10:12:44.388Z"
+    },
+    {
+      "source": "commons",
+      "query": "India street intitle:1903 filetype:bitmap",
+      "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
+      "at": "2026-12-21T11:48:01.335Z"
+    },
+    {
+      "source": "commons",
+      "query": "Japan train intitle:1966 filetype:bitmap",
+      "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
+      "at": "2026-12-21T11:48:02.373Z"
+    },
+    {
+      "source": "commons",
+      "query": "Egypt family intitle:1939 filetype:bitmap",
+      "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
+      "at": "2026-12-21T11:48:03.628Z"
+    },
+    {
+      "source": "commons",
+      "query": "China factory intitle:1924 filetype:bitmap",
+      "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
+      "at": "2026-12-21T11:49:45.060Z"
+    },
+    {
+      "source": "commons",
+      "query": "India family intitle:1914 filetype:bitmap",
+      "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
+      "at": "2026-12-21T11:51:22.880Z"
+    },
+    {
+      "source": "commons",
+      "query": "Japan market intitle:1929 filetype:bitmap",
+      "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
+      "at": "2026-12-21T11:51:23.703Z"
+    },
+    {
+      "source": "commons",
+      "query": "London fashion intitle:1999 filetype:bitmap",
+      "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
+      "at": "2026-12-21T11:51:28.009Z"
+    },
+    {
+      "source": "commons",
+      "query": "Mexico factory intitle:1907 filetype:bitmap",
+      "message": "API error: cirrussearch-too-busy-error Search is currently too busy. Please try again later.",
+      "at": "2026-12-21T11:51:29.100Z"
     }
   ]
 }
